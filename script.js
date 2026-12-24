@@ -118,7 +118,7 @@ async function handleSubmit(event) {
       showStatus(getErrorText(response.status));
     }
   } catch (error) {
-    showStatus("通信できませんでした。接続を確認してください。");
+    showStatus("アカウント名が見つかりませんでした。");
   } finally {
     setSending(false);
   }
