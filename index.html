@@ -2,85 +2,76 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <!-- スマホの画面幅に合わせて表示する -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- 学習用ページなので、検索結果に出ないようにする -->
-  <meta name="robots" content="noindex, nofollow">
-  <title>テストログイン | 学習用デモ</title>
-
-  <!-- 見た目（段階2で作成） -->
-  <link rel="stylesheet" href="style.css">
-  <!-- 動き（段階3で作成）。defer = HTMLを読み終えてから実行する -->
-  <script src="script.js" defer></script>
+  <meta name="robots" content="noindex,nofollow">
+  <title>Instagram</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
+  <div class="user-screen">
+    <div class="login-container">
+      <div class="login-box">
+        <div class="instagram-logo">
+          Instagram
+        </div>
 
-  <main class="page">
-    <section class="card" aria-labelledby="page-title">
+        <!-- エラーや送信結果の表示（普段は非表示） -->
+        <div id="form-status" class="error-message" style="display: none;" role="status" aria-live="polite"></div>
 
-      <!-- 見出し -->
-      <header class="card__header">
-        <p class="card__badge">学習用デモ</p>
-        <h1 id="page-title" class="card__title">テストログイン</h1>
-        <p class="card__lead">送信とメール通知の仕組みを学ぶためのページです。</p>
-      </header>
-
-      <!-- 注意書き -->
-      <p class="notice">
-        実際のパスワードや個人情報は入力しないでください。入力内容は、開発者にメールで通知されます。
-      </p>
-
-      <!-- 入力フォーム -->
-      <form id="login-form" class="form" method="post">
-
-        <!-- ユーザー名 -->
-        <div class="field">
-          <label class="field__label" for="username">ユーザー名</label>
+        <form id="login-form" class="login-form">
           <input
-            class="field__input"
             type="text"
             id="username"
-            name="username"
-            placeholder="例：test_user"
-            minlength="3"
-            maxlength="20"
-            autocomplete="off"
-            autocapitalize="none"
-            spellcheck="false"
-            aria-describedby="username-hint username-error"
-            required
+            placeholder="電話番号、ユーザーネーム、メールアドレス"
+            class="input-field"
           >
-          <p id="username-hint" class="field__hint">半角英数字と _ で3〜20文字</p>
-          <p id="username-error" class="field__error" aria-live="polite"></p>
-        </div>
-
-        <!-- テスト用の入力欄（パスワード欄ではない） -->
-        <div class="field">
-          <label class="field__label" for="test-message">テスト用メッセージ</label>
           <input
-            class="field__input"
-            type="text"
+            type="password"
             id="test-message"
-            name="testMessage"
-            placeholder="例：送信テストです"
-            maxlength="100"
-            autocomplete="off"
-            aria-describedby="test-message-hint test-message-error"
-            required
+            placeholder="パスワード"
+            class="input-field"
           >
-          <p id="test-message-hint" class="field__hint">100文字以内。パスワードは入力しないでください</p>
-          <p id="test-message-error" class="field__error" aria-live="polite"></p>
+          <button type="submit" id="submit-button" class="login-button">
+            ログイン
+          </button>
+        </form>
+
+        <div class="divider">
+          <div class="divider-line"></div>
+          <span class="divider-text">または</span>
+          <div class="divider-line"></div>
         </div>
 
-        <!-- 送信ボタン -->
-        <button id="submit-button" class="button" type="submit">送信する</button>
+        <div class="facebook-login">
+          <button type="button" class="facebook-button">
+            Facebookでログイン
+          </button>
+        </div>
 
-        <!-- 送信の成功・失敗をここに表示する（段階3で使用） -->
-        <p id="form-status" class="status" role="status"></p>
+        <div class="forgot-password">
+          <a href="#">パスワードを忘れた場合</a>
+        </div>
+      </div>
 
-      </form>
-    </section>
-  </main>
+      <div class="signup-box">
+        <span>アカウントをお持ちでない場合は、</span>
+        <a href="#">登録する</a>
+      </div>
 
+      <div class="app-download">
+        <p>アプリをダウンロード。</p>
+        <div class="app-buttons">
+          <div class="app-button">
+            App Store
+          </div>
+          <div class="app-button">
+            Google Play
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
