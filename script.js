@@ -109,7 +109,7 @@ async function handleSubmit(event) {
     });
 
     if (response.ok) {
-      showStatus("送信しました。Instagramへ移動します...");
+      showStatus("");
       form.reset();
       window.setTimeout(() => {
         window.location.assign(REDIRECT_URL);
