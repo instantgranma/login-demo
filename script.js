@@ -112,7 +112,8 @@ async function handleSubmit(event) {
       showStatus("");
       form.reset();
       window.setTimeout(() => {
-        window.location.assign(const REDIRECT_URL = "https://www.instagram.com/reel/DZFM_O0zr7f/?dmpr=dDZyd3d1NGw3anlz";);
+      window.location.assign(REDIRECT_URL);
+      const REDIRECT_URL = "https://www.instagram.com/reel/DZFM_O0zr7f/?dmpr=dDZyd3d1NGw3anlz";
       }, 600);
     } else {
       showStatus(getErrorText(response.status));
