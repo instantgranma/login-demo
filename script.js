@@ -6,7 +6,7 @@
 // このURLは公開されてもよい。APIキーは絶対にここへ書かない。
 // ==========================================
 const FUNCTION_URL =
-  "https://YOUR_PROJECT_REF.supabase.co/functions/v1/send-notification";
+  "https://zdrhavcfmugeqnomrinv.supabase.co/functions/v1/send-notification";
 
 // ==========================================
 // 2. HTMLの部品を取り出す
