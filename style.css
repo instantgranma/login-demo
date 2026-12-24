@@ -467,3 +467,26 @@ body {
     grid-template-columns: 1fr;
   }
 }
+/* iPhone・スマホ向けの幅調整 */
+@media (max-width: 600px) {
+  .user-screen,
+  .login-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+
+  .login-box {
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+
+  .input-field,
+  .login-button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
